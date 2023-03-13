@@ -36,6 +36,6 @@
 |26|27|28|29|||
 
 ## 🦎 주간 스프린트 회의/회고
-|[Team Sprint1]|[Team Sprint2]|[Team Sprint3]|
+|[Team Sprint1](https://github.com/LIKELION4-MofMof/MofMof/wiki/Week-1-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%EA%B3%84%ED%9A%8D)|[Team Sprint2]|[Team Sprint3]|
 |---|---|---|
 |3월 9일 ~ 15일|3월 16일 ~ 22일|3월 23일 ~ 29일|
