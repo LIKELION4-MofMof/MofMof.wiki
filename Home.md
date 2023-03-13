@@ -18,8 +18,8 @@
 |26|27|28|29|30|31|
 
 ## 🦎 주간 스프린트 회의/회고
-|[Week 1](https://github.com/LIKELION4-MofMof/MofMof/wiki/Week-1-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%EA%B3%84%ED%9A%8D)|[Week 2]|[Week 3]|
+|Week 1|[Week 2]|[Week 3]|
 |---|---|---|
 |3/10 ~ 3/15|3/16 ~ 3/22|3/23~ 3/29|
-|계획|리뷰|계획|계획|
+|[계획](https://github.com/LIKELION4-MofMof/MofMof/wiki/Week-1-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%EA%B3%84%ED%9A%8D)|계획|계획|
 |리뷰|리뷰|리뷰|
