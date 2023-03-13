@@ -7,20 +7,25 @@
 ## Progress
 <details>
 <summary> 데일리 스크럼 </summary>
+
 - [3월 10일](https://github.com/LIKELION4-MofMof/MofMof/wiki/23%EB%85%84-3%EC%9B%94-10%EC%9D%BC-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)  
 - [3월 13일](https://github.com/LIKELION4-MofMof/MofMof/wiki/23%EB%85%84-3%EC%9B%94-13%EC%9D%BC-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)  
 - [3월 14일]()
+
 </details>
 
 <details>
 <summary> 주간 스프린트 계획 </summary>
+
 - [Week 1](https://github.com/LIKELION4-MofMof/MofMof/wiki/Week-1-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%EA%B3%84%ED%9A%8D)
 - [Week 2]()
 - [Week 3]()
+
 </details>
 
 <details>
 <summary> 주간 스프린트 회고 </summary>
+
 - [Week 1]()
 - [Week 2]()
 - [Week 3]()
