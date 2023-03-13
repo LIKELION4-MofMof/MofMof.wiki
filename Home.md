@@ -3,8 +3,7 @@
 "Mof Mof" 프로젝트 과정이 담겨있는 공간입니다.
 
 ## 🦎 팀원 소개
-|[노주희](https://github.com/jh1109)|[함종석](https://github.com/hamjongseok)|[정선희](https://github.com/Sunny-SunHeeJung)|
-[문창환](https://github.com/hwanyplaying)|[조소린](https://github.com/sorinworld)|
+|[노주희](https://github.com/jh1109)|[함종석](https://github.com/hamjongseok)|[정선희](https://github.com/Sunny-SunHeeJung)|[문창환](https://github.com/hwanyplaying)|[조소린](https://github.com/sorinworld)|
 |---|---|---|---|---|
 |![노주희](https://user-images.githubusercontent.com/87050952/224585794-93a6a45e-9f94-4564-bb56-e47cec51714d.png)|![함종석](https://user-images.githubusercontent.com/87050952/224585811-a09b98c3-bde6-47ba-bb63-f5de5d7aa753.png)|![정선희](https://user-images.githubusercontent.com/87050952/224585841-8a525932-77fb-45cd-ba85-fb71a9168c9e.png)|![문창환](https://user-images.githubusercontent.com/87050952/224585778-a495845c-a595-47e4-be14-bbef8d31906a.png)|![조소린](https://user-images.githubusercontent.com/87050952/224586411-69b438cc-11b1-49bc-ab5d-e0b69d8183f0.png)|]
 
