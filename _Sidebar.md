@@ -25,9 +25,9 @@
 </details>
 
 <details>
-<summary> 주간 스프린트 회고 </summary>
+<summary> 주간 스프린트 리뷰 </summary>
 
-- [Week 1]()
+- [Week 1](https://github.com/LIKELION4-MofMof/MofMof/wiki/Week-1-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%EB%A6%AC%EB%B7%B0)
 - [Week 2]()
 - [Week 3]()
 </details>
