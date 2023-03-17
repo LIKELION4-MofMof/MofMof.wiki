@@ -12,7 +12,7 @@
 - [3월 13일](https://github.com/LIKELION4-MofMof/MofMof/wiki/23%EB%85%84-3%EC%9B%94-13%EC%9D%BC-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)  
 - [3월 14일](https://github.com/LIKELION4-MofMof/MofMof/wiki/23%EB%85%84-3%EC%9B%94-14%EC%9D%BC-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)
 - [3월 15일](https://github.com/LIKELION4-MofMof/MofMof/wiki/23%EB%85%84-3%EC%9B%94-15%EC%9D%BC-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)
-- [3월 16일]()
+- [3월 16일](https://github.com/LIKELION4-MofMof/MofMof/wiki/23%EB%85%84-3%EC%9B%94-16%EC%9D%BC-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)
 - [3월 17일](https://github.com/LIKELION4-MofMof/MofMof/wiki/23%EB%85%84-3%EC%9B%94-17%EC%9D%BC-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)
 
 </details>
