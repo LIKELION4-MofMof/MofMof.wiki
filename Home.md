@@ -22,4 +22,4 @@
 |:---:|:---:|:---:|
 |3/10 ~ 3/15|3/16 ~ 3/22|3/23~ 3/29|
 |[계획](https://github.com/LIKELION4-MofMof/MofMof/wiki/Week-1-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%EA%B3%84%ED%9A%8D)|[계획](https://github.com/LIKELION4-MofMof/MofMof/wiki/Week-2-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%EA%B3%84%ED%9A%8D)|[계획](https://github.com/LIKELION4-MofMof/MofMof/wiki/Week-3-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%EA%B3%84%ED%9A%8D)|
-|[리뷰](https://github.com/LIKELION4-MofMof/MofMof/wiki/Week-1-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%EB%A6%AC%EB%B7%B0)|[리뷰](https://github.com/LIKELION4-MofMof/MofMof/wiki/Week-2-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%EB%A6%AC%EB%B7%B0)|리뷰|
+|[리뷰](https://github.com/LIKELION4-MofMof/MofMof/wiki/Week-1-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%EB%A6%AC%EB%B7%B0)|[리뷰](https://github.com/LIKELION4-MofMof/MofMof/wiki/Week-2-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%EB%A6%AC%EB%B7%B0)|[리뷰](https://github.com/LIKELION4-MofMof/MofMof/wiki/Week-3-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%EB%A6%AC%EB%B7%B0(%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8%EB%A5%BC-%EB%A7%88%EC%B9%98%EB%A9%B0))|
