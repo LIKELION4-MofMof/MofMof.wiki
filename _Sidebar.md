@@ -38,7 +38,7 @@
 
 - [Week 1](https://github.com/LIKELION4-MofMof/MofMof/wiki/Week-1-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%EB%A6%AC%EB%B7%B0)
 - [Week 2](https://github.com/LIKELION4-MofMof/MofMof/wiki/Week-2-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%EB%A6%AC%EB%B7%B0)
-- [Week 3]()
+- [Week 3](https://github.com/LIKELION4-MofMof/MofMof/wiki/Week-3-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%EB%A6%AC%EB%B7%B0(%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8%EB%A5%BC-%EB%A7%88%EC%B9%98%EB%A9%B0))
 </details>
 
 ## Ground Rule
